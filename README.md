@@ -1,10 +1,15 @@
 # 🚌🚕🏍️🚲 Análisis de Movilidad Multimodal en Bogotá (2025)
 
-### Autores: Sebastián David Ardila Cuastumal, Kevin Darley Perez Martin, Maira Paula Rodriguez Diaz
-### Instructor: Msc. Ing. Gian Andrei Gómez  
-### Programa: Análisis y Desarrollo de Software – SENA  
-### Fecha: 6/12/2025
+"""
+Proyecto: Movilidad Multimodal en Bogotá
+Programa: ADSO – SENA
+Ficha: 3065370
 
+Autores:
+- Sebastián Ardila
+- Maria Paula Rodríguez
+- Kevin Darley Pérez
+"""
 ---
 
 # 📊 Descripción del Proyecto
