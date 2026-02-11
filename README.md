@@ -1,15 +1,10 @@
 # 🚌🚕🏍️🚲 Análisis de Movilidad Multimodal en Bogotá (2025)
-
-"""
 Proyecto: Movilidad Multimodal en Bogotá
 Programa: ADSO – SENA
 Ficha: 3065370
 
 Autores:
 - Sebastián Ardila
-- Maria Paula Rodríguez
-- Kevin Darley Pérez
-"""
 ---
 
 # 📊 Descripción del Proyecto
